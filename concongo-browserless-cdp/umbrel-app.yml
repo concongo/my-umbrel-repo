@@ -1,0 +1,28 @@
+manifestVersion: 1.1
+id: concongo-browserless-cdp
+category: developer
+name: Browserless CDP
+version: "1.0.0"
+tagline: Private Chrome DevTools Protocol browser for agents
+description: >-
+  Browserless CDP provides a private headless Chromium browser endpoint
+  that agents and automation tools can control through the Chrome DevTools
+  Protocol. It can be used by OpenClaw, Hermes, and other agentic workflows
+  for browser automation, screenshots, page inspection, and web interaction.
+
+developer: Browserless
+website: https://www.browserless.io/
+dependencies: []
+repo: https://github.com/browserless/browserless
+support: https://github.com/browserless/browserless/issues
+port: 3000
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Initial Browserless CDP app for private agent browser automation.
+torOnly: false
+permissions: []
+submitter: Jose
+submission: local

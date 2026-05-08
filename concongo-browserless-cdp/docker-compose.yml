@@ -1,0 +1,21 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: concongo-browserless-cdp_web_1
+      APP_PORT: 3000
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/browserless/chromium:latest
+    restart: on-failure
+    stop_grace_period: 1m
+    shm_size: "2gb"
+    environment:
+      TOKEN: "$APP_SEED"
+      CONCURRENT: "2"
+      TIMEOUT: "120000"
+      CORS: "true"
+      DEFAULT_BLOCK_ADS: "true"
+      ENABLE_DEBUGGER: "true"
